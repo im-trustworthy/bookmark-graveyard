@@ -29,7 +29,7 @@
     "@supabase/supabase-js": "^2.110.1",
     "jsdom": "^29.1.1",
     "mcp-handler": "2.3.0",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "openai": "^6.45.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
@@ -46,9 +46,12 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5",
     "vitest": "^4.1.10"
+  },
+  "overrides": {
+    "postcss-selector-parser": "^6.1.6"
   }
 }
