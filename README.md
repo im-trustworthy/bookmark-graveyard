@@ -354,8 +354,8 @@ what the app has already stored, so it is free.
 ## Deploy anywhere
 
 Bookmark Graveyard is a standard Node.js app. Use any host that runs Node 22+ and takes environment
-variables. [Render](https://render.com) is what the author uses. [Vercel](https://vercel.com) works
-too. Neither is required.
+variables. [Vercel](https://vercel.com) and [Render](https://render.com) each have a one-click setup
+below. Neither is required.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/im-trustworthy/bookmark-graveyard)
 

@@ -416,8 +416,8 @@ paste them by hand, they are safe to run twice.
 ## Deploying (any host)
 
 Bookmark Graveyard runs on any host that supports Node.js 22+ and takes environment variables:
-`npm ci && npm run build`, then `npm start`. Render is what the author uses (below); Vercel works
-too (the next section). Neither is required.
+`npm ci && npm run build`, then `npm start`. Render and Vercel each have
+their own steps below. Neither is required.
 
 The app ships with an optional site-wide password wall (`src/proxy.ts`). Set `GATE_PASSWORD` and
 every visitor gets a password prompt before anything — even the landing page — is served, except a
